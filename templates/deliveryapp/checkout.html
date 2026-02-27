@@ -1,0 +1,14 @@
+{% extends 'deliveryapp/base.html' %}
+{% block content %}
+
+<h2>Enter Delivery Address</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    <textarea name="address" class="form-control" required></textarea>
+    <button type="submit" class="btn btn-success mt-2">
+        Confirm Order
+    </button>
+</form>
+
+{% endblock %}
